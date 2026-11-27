@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Peace Bubbles</string>
+    <string name="brand_eyebrow">PeaceGrooves</string>
+    <string name="welcome_tagline">A little space to breathe.</string>
+    <string name="welcome_begin">Begin</string>
+    <string name="daily_affirmation_label">Today\'s Affirmation</string>
+    <string name="footer_brand">PeaceGrooves • imagine. create. peace.</string>
+
+    <string name="cd_back_welcome">Return to welcome screen</string>
+    <string name="cd_pause">Pause bubbles</string>
+    <string name="cd_resume">Resume bubbles</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_close_settings">Close settings</string>
+    <string name="cd_bubble_hidden">Floating peace bubble, tap or press Enter to pop</string>
+    <string name="cd_bubble_clear">Floating bubble with word %1$s, tap or press Enter to pop</string>
+
+    <string name="paused_badge">Paused — take a breath</string>
+    <string name="resume_hint">Tap to resume</string>
+
+    <string name="settings_title">Sanctuary Settings</string>
+    <string name="settings_section_sound">Sound</string>
+    <string name="settings_bubble_tones_title">Bubble tones</string>
+    <string name="settings_bubble_tones_desc">Soft melodic notes when a bubble pops</string>
+    <string name="settings_pop_volume">Bubble tone volume</string>
+    <string name="settings_ambient_sound_title">Ambient soundscape</string>
+    <string name="settings_ambient_sound_desc">Gentle harmonic pad that fades in softly</string>
+    <string name="settings_ambient_volume">Ambient volume</string>
+
+    <string name="settings_section_motion">Motion &amp; Comfort</string>
+    <string name="settings_bubble_speed">Bubble drift speed</string>
+    <string name="speed_gentle">Gentle</string>
+    <string name="speed_calm">Calm</string>
+    <string name="speed_flowing">Flowing</string>
+
+    <string name="settings_show_words_title">Show words clearly</string>
+    <string name="settings_show_words_desc">Make words readable inside bubbles before popping</string>
+    <string name="settings_reduced_motion_title">Reduced motion</string>
+    <string name="settings_reduced_motion_desc">Slower, steadier drift with minimal ripple particles</string>
+    <string name="settings_system_reduced_motion">Device reduced-motion preference is active</string>
+
+    <string name="settings_section_appearance">Theme</string>
+    <string name="settings_theme_title">Pastel sky</string>
+    <string name="theme_morning_dew">Morning Dew</string>
+    <string name="theme_sunset_glow">Sunset Glow</string>
+    <string name="theme_twilight_calm">Twilight Calm</string>
+
+    <string name="settings_ambient_soundscape_type">Soundscape</string>
+    <string name="soundscape_spa_harmony">Spa Harmony</string>
+    <string name="soundscape_gentle_ocean">Gentle Ocean</string>
+    <string name="soundscape_soft_rain">Soft Rain</string>
+
+    <string name="settings_haptic_feedback_title">Haptic feedback</string>
+    <string name="settings_haptic_feedback_desc">Subtle gentle pulse when a bubble pops</string>
+
+    <string name="cd_daily_streak">Daily streak: %1$d days, heart %2$d percent filled</string>
+</resources>

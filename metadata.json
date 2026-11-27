@@ -1,0 +1,6 @@
+{
+  "name": "Peace Bubbles",
+  "description": "A calming mindfulness game by PeaceGrooves where translucent soap bubbles float gently across dreamy pastel gradients, revealing uplifting words when popped.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
